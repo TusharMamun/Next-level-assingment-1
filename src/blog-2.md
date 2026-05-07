@@ -1,0 +1,3 @@
+How do Generics allow you to build reusable components and functions that stay strictly typed regardless of the data structures passed in?
+
+Generics allow you to build reusable components by using type parameters—placeholders like <T>—that let a single function or class operate on different data types without losing strict compile-time type checking. Instead of writing separate versions of the same logic for strings, numbers, or custom objects, you write it once, and the compiler automatically "fills in" the specific type when you use it.

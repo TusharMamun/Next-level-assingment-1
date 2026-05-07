@@ -1,0 +1,3 @@
+Why is any labeled a "type safety hole," and why is unknown the safer choice for handling unpredictable data? Explain the concept of type narrowing.
+=> In TypeScript, any is considered a "type safety hole" because it completely disables the type-checking system, allowing developers to treat variables as any type without compiler errors. 
+Conversely, unknown is the safer alternative for unpredictable data because it requires developers to explicitly verify the data's type (narrowing) before acting on it

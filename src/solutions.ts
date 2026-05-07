@@ -49,7 +49,7 @@ this.grade = grade
     getDetails(){
 console.log(`"Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}";`)
     }
-
+// faa
 }
 // const student = new Student("Alice", 20, "A");
 // student.getDetails()
